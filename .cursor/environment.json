@@ -1,0 +1,11 @@
+{
+  "name": "Mobile-repo (Expo)",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "expo-web",
+      "command": "npm run web"
+    }
+  ],
+  "ports": [8081]
+}
